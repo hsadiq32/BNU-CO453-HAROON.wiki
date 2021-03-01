@@ -30,24 +30,27 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/UML.PNG" width="700" />  
+
 ## Testing
 ### Console Screen Shots (12 Marks)
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
+
 1. Starting the Application
 2. Inputting values
 3. Outputting results
-4. Displaying a message to BAME groups    
+4. Displaying a message to BAME groups  
 
-*Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-### Web Screen Shots (12 Marks)
-*Please replace these examples*    
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/Console%20Screen%20Shots.PNG" width="700" />      
+  
+### Web Screen Shots (12 Marks)  
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/BmiCalculator%20-%20CO453_WebApps%20-%20Google%20Chrome%2001_03_2021%2020_40_37.png" width="400" />    
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/BmiCalculator%20-%20CO453_WebApps%20-%20Google%20Chrome%2001_03_2021%2020_41_23.png" width="400" />    
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/BmiCalculator%20-%20CO453_WebApps%20-%20Google%20Chrome%2001_03_2021%2020_41_40.png" width=400" />    
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/BmiCalculator%20-%20CO453_WebApps%20-%20Google%20Chrome%2001_03_2021%2020_42_16.png" width=400" />     
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/H.S.%20Home%20Page%20-%20CO453_WebApps%20-%20Google%20Chrome%2001_03_2021%2021_02_01.png" width=400" />  
+ 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
