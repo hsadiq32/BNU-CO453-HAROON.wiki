@@ -110,6 +110,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 47 |  Metric 193CM OverweightBMI | CM: 1.93, Weight:95.2544 | 25 | 25.6 | pass |
 | 48 |  Metric 193CM UnderWeightBMI | CM: 1.93, Weight:61.235 | 16 | 16.4 | pass |
 
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/UnitTest.PNG"/> 
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
