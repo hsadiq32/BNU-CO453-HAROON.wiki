@@ -59,6 +59,57 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+| Test No. | Test Type | Input Data | Expected Result | Actual Result | Comment |
+|:---:|-----|------|------|------|------|
+| 01 |  Imperical 5ft0 NormalBMI | Feet: 5, Inches:0, Weight:135 | 26 | 26.4 | pass |
+| 02 |  Imperical 5ft0 ObeseClassIBMI | Feet: 5, Inches:0, Weight:180 | 35 | 35.2 | pass |
+| 03 |  Imperical 5ft0 ObeseClassIIBMI | Feet: 5, Inches:0, Weight:210 | 41 | 41 | pass |
+| 04 |  Imperical 5ft0 ObeseClassIIIBMI | Feet: 5, Inches:0, Weight:250 | 40=< | 48.8 | pass |
+| 05 |  Imperical 5ft0 OverweightBMI | Feet: 5, Inches:0, Weight:155 | 30 | 30.3 | pass |
+| 06 |  Imperical 5ft0 UnderWeightBMI | Feet: 5, Inches:0, Weight:100 | 19 | 19.5 | pass |
+| 07 |  Imperical 5ft6 NormalBMI | Feet: 5, Inches:6, Weight:135 | 21 | 21.8 | pass |
+| 08 |  Imperical 5ft6 ObeseClassIBMI | Feet: 5, Inches:6, Weight:180 | 29 | 29 | pass |
+| 09 |  Imperical 5ft6 ObeseClassIIBMI | Feet: 5, Inches:6, Weight:210 | 34 | 33.9 | pass |
+| 10 |  Imperical 5ft6 ObeseClassIIIBMI | Feet: 5, Inches:6, Weight:400 | 40=< | 64.6 | pass |
+| 11 |  Imperical 5ft6 OverweightBMI | Feet: 5, Inches:6, Weight:155 | 25 | 25 | pass |
+| 12 |  Imperical 5ft6 UnderWeightBMI | Feet: 5, Inches:6, Weight:100 | 16 | 16.1 | pass |
+| 13 |  Imperical 6ft0 NormalBMI | Feet: 6, Inches:0, Weight:155 | 21 | 21 | pass |
+| 14 |  Imperical 6ft0 ObeseClassIBMI | Feet: 6, Inches:0, Weight:215 | 29 | 29.2 | pass |
+| 15 |  Imperical 6ft0 ObeseClassIIBMI | Feet: 6, Inches:0, Weight:250 | 34 | 33.9 | pass |
+| 16 |  Imperical 6ft0 ObeseClassIIIBMI | Feet: 6, Inches:0, Weight:400 | 40=< | 54.2 | pass |
+| 17 |  Imperical 6ft0 OverweightBMI | Feet: 6, Inches:0, Weight:190 | 25 | 25.8 | pass |
+| 18 |  Imperical 6ft0 UnderWeightBMI | Feet: 6, Inches:0, Weight:105 | 14 | 14.2 | pass |
+| 19 |  Imperical 6ft4 NormalBMI | Feet: 6, Inches:4, Weight:175 | 21 | 21.3 | pass |
+| 20 |  Imperical 6ft4 ObeseClassIBMI | Feet: 6, Inches:4, Weight:240 | 29 | 29.2 | pass |
+| 21 |  Imperical 6ft4 ObeseClassIIBMI | Feet: 6, Inches:4, Weight:290 | 35 | 35.3 | pass |
+| 22 |  Imperical 6ft4 ObeseClassIIIBMI | Feet: 6, Inches:4, Weight:400 | 40=< | 48.7 | pass |
+| 23 |  Imperical 6ft4 OverweightBMI | Feet: 6, Inches:4, Weight:210 | 25 | 25.6 | pass |
+| 24 |  Imperical 6ft4 UnderWeightBMI | Feet: 6, Inches:4, Weight:135 | 16 | 16.4 | pass |
+| 25 |  Metric 152CM NormalBMI | CM: 1.52, Weight:61.235 | 26 | 26.5 | pass |
+| 26 |  Metric 152CM ObeseClassIBMI | CM: 1.52, Weight:81.6466 | 35 | 35.3 | pass |
+| 27 |  Metric 152CM ObeseClassIIBMI | CM: 1.52, Weight:95.2544 | 41 | 41.2 | pass |
+| 28 |  Metric 152CM ObeseClassIIIBMI | CM: 1.52, Weight:113.398 | 40=< | 49.1 | pass |
+| 29 |  Metric 152CM OverweightBMI | CM: 1.52, Weight:70.3068 | 30 | 30.4 | pass |
+| 30 |  Metric 152CM UnderWeightBMI | CM: 1.52, Weight:45.3592 | 19 | 19.6 | pass |
+| 31 |  Metric 167CM NormalBMI | CM: 1.67, Weight:61.235 | 21 | 22 | pass |
+| 32 |  Metric 167CM ObeseClassIBMI | CM: 1.67, Weight:81.6466 | 29 | 29.3 | pass |
+| 33 |  Metric 167CM ObeseClassIIBMI | CM: 1.67, Weight:95.2544 | 34 | 34.2 | pass |
+| 34 |  Metric 167CM ObeseClassIIIBMI | CM: 1.67, Weight:181.437 | 40=< | 65.1 | pass |
+| 35 |  Metric 167CM OverweightBMI | CM: 1.67, Weight:70.3068 | 25 | 25.2 | pass |
+| 36 |  Metric 167CM UnderWeightBMI | CM: 1.67, Weight:45.3592 | 16 | 16.3 | pass |
+| 37 |  Metric 182CM NormalBMI | CM: 1.82, Weight:70.3068 | 21 | 21.2 | pass |
+| 38 |  Metric 182CM ObeseClassIBMI | CM: 1.82, Weight:97.5224 | 29 | 29.4 | pass |
+| 39 |  Metric 182CM ObeseClassIIBMI | CM: 1.82, Weight:113.398 | 34 | 34.2 | pass |
+| 40 |  Metric 182CM ObeseClassIIIBMI | CM: 1.82, Weight:181.437 | 40=< | 54.8 | pass |
+| 41 |  Metric 182CM OverweightBMI | CM: 1.82, Weight:86 | 25 | 26 | pass |
+| 42 |  Metric 182CM UnderWeightBMI | CM: 1.82, Weight:47.6272 | 14 | 14.4 | pass |
+| 43 |  Metric 193CM NormalBMI | CM: 1.93, Weight:79.3787 | 21 | 21.3 | pass |
+| 44 |  Metric 193CM ObeseClassIBMI | CM: 1.93, Weight:108.862 | 29 | 29.2 | pass |
+| 45 |  Metric 193CM ObeseClassIIBMI | CM: 1.93, Weight:131.542 | 35 | 35.3 | pass |
+| 46 |  Metric 193CM ObeseClassIIIBMI | CM: 1.93, Weight:181.437 | 40=< | 48.7 | pass |
+| 47 |  Metric 193CM OverweightBMI | CM: 1.93, Weight:95.2544 | 25 | 25.6 | pass |
+| 48 |  Metric 193CM UnderWeightBMI | CM: 1.93, Weight:61.235 | 16 | 16.4 | pass |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
