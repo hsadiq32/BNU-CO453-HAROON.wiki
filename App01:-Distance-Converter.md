@@ -68,9 +68,8 @@ The Application should:
 | 02 | Invalid unit | choice = 55 | Error Message | Invalid choice | pass |
 | 03 | Invalid number | choice = "miles" | Error Message | Invalid Input | pass |
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1.	Allowing the user to reverse the units with a button or command would make the program more user friendly.
+2.	Adding even more values into the program would increase the range of usability with the distance converter.
+3.	Adding an option to change the significant figures (s.f.) of the results with the converter would be useful for large numbers, getting more/less accurate results when needed.
+4.	The distance converter could be imported to other solutions such as a fuel economy calculator where the user needs to convert kilometres to miles for an mpg calculation.
+5.	Add a method that describes the calculation to the user, step by step.
