@@ -113,9 +113,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 <img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/UnitTest.PNG"/> 
 
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1.	An improvement could be adding other factors such as gender, age and ethnicity to affect the BMI score would make the program more accurate and accustomed to the user.
+2.	Allowing the user to save, log and view there BMI statistics in an SQLite database would be a great extension to the program, making the program more useful being multi-functional.
+3.	Using external fixed factors such as a 100m race can be linked to body-fat percentage, which can then be interpolated into the program providing detailed results even with limited professional apparatus.
+4.	A limitation of my Web App is that it requires a web browser to view and interact with the code, making it less user friendly than simply an app coded in android studio for mobile devices. 
+5.	Another improvement could be to allowing a wider range of units for height and weight to be entered for extra flexibility.
