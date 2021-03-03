@@ -59,6 +59,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+
+### Valid Data
 | Test No. | Test Type | Input Data | Expected Result | Actual Result | Comment |
 |:---:|-----|------|------|------|------|
 | 01 |  Imperical 5ft0 NormalBMI | Feet: 5, Inches:0, Weight:135 | 26 | 26.4 | pass |
@@ -110,6 +112,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 47 |  Metric 193CM OverweightBMI | CM: 1.93, Weight:95.2544 | 25 | 25.6 | pass |
 | 48 |  Metric 193CM UnderWeightBMI | CM: 1.93, Weight:61.235 | 16 | 16.4 | pass |
 
+### Invalid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid unit | choice = 23 | Error Message | Invalid choice | pass |
+| 02 | Invalid weight | weight = "24ksd" | Error Message | Invalid Input | pass |
+| 03 | Invalid height | feet = "test" | Error Message | Invalid Input | pass |
+
+### Unit Testing
 <img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App02/UnitTest.PNG"/> 
 
 ## Evaluation (20 Marks)
