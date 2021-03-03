@@ -29,34 +29,38 @@ The Application should:
 ### Stage 3
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
-*The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
-This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
+![App01 Class Diagram](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/UML.PNG)
 
 ## Console Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+![Screen Shot](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/console1.PNG)
+![Screen Shot](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/console2.PNG)
+
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
-*A screen shot of the Web App version of the distance converter should be placed here*
+![](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/H.S.%20Home%20Page%20-%20CO453_WebApps%20-%20Google%20Chrome%2001_03_2021%2021_02_01.png)
+![](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/DistanceConverter%20-%20CO453_WebApps%20-%20Google%20Chrome%2002_03_2021%2017_13_08.png)
+![](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/Screenshot%202021-03-02%20171440.png)
+![](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/DistanceConverter%20-%20CO453_WebApps%20-%20Google%20Chrome%2002_03_2021%2017_13_39.png)
+![](https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App01/DistanceConverter%20-%20CO453_WebApps%20-%20Google%20Chrome%2002_03_2021%2017_15_33.png)
 ## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 |  | ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | ok |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | ok |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | ok |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | ok |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | ok |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | ok |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
