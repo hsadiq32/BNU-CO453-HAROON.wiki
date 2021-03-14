@@ -32,7 +32,70 @@ The first version of this application will allow a tutor to enter a single mark 
 <img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/consoleApp.png" width="60%">
 
 ### Results of Unit Testing (44 Marks)
-*Unit testing screen shot to be inserted by the student*
+#### Unit Test
+
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/Unit%20Testing.png" width="30%">
+
+#### Valid Data Test
+| Test Type | Input Data | Expected Result | Actual Result | Comment |
+|:---:|-----|------|------|------|
+| Test Grade A 100 Marks | Total: 100, Marks:100 | A | A | pass |
+| Test Grade A 70 Marks | Total: 100, Marks:70 | A | A | pass |
+| Test Grade A 80 Marks | Total: 100, Marks:80 | A | A | pass |
+| Test Grade A 90 Marks | Total: 100, Marks:90 | A | A | pass |
+| Test Grade A Random Loop Test: 1 | Marks:89 | A | A | pass |
+| Test Grade A Random Loop Test: 2 | Marks:71 | A | A | pass |
+| Test Grade A Random Loop Test: 3 | Marks:89 | A | A | pass |
+| Test Grade A Random Loop Test: 4 | Marks:76 | A | A | pass |
+| Test Grade A Random Loop Test: 5 | Marks:80 | A | A | pass |
+| Test Grade B 60 Marks | Total: 100, Marks:60 | B | B | pass |
+| Test Grade B Random Loop Test: 1 | Marks:68 | B | B | pass |
+| Test Grade B Random Loop Test: 2 | Marks:69 | B | B | pass |
+| Test Grade B Random Loop Test: 3 | Marks:63 | B | B | pass |
+| Test Grade B Random Loop Test: 4 | Marks:60 | B | B | pass |
+| Test Grade B Random Loop Test: 5 | Marks:62 | B | B | pass |
+| Test Grade C 50 Marks | Total: 100, Marks:50 | C | C | pass |
+| Test Grade C Random Loop Test: 1 | Marks:51 | C | C | pass |
+| Test Grade C Random Loop Test: 2 | Marks:58 | C | C | pass |
+| Test Grade C Random Loop Test: 3 | Marks:51 | C | C | pass |
+| Test Grade C Random Loop Test: 4 | Marks:56 | C | C | pass |
+| Test Grade C Random Loop Test: 5 | Marks:55 | C | C | pass |
+| Test Grade D 40 Marks | Total: 100, Marks:40 | D | D | pass |
+| Test Grade D Random Loop Test: 1 | Marks:41 | D | D | pass |
+| Test Grade D Random Loop Test: 2 | Marks:46 | D | D | pass |
+| Test Grade D Random Loop Test: 3 | Marks:44 | D | D | pass |
+| Test Grade D Random Loop Test: 4 | Marks:44 | D | D | pass |
+| Test Grade D Random Loop Test: 5 | Marks:43 | D | D | pass |
+| Test Grade F 10 Marks | Total: 100, Marks:10 | F | F | pass |
+| Test Grade F 20 Marks | Total: 100, Marks:20 | F | F | pass |
+| Test Grade F 30 Marks | Total: 100, Marks:30 | F | F | pass |
+| Test Grade F Random Loop Test: 1 | Marks:10 | F | F | pass |
+| Test Grade F Random Loop Test: 2 | Marks:28 | F | F | pass |
+| Test Grade F Random Loop Test: 3 | Marks:26 | F | F | pass |
+| Test Grade F Random Loop Test: 4 | Marks:5 | F | F | pass |
+| Test Grade F Random Loop Test: 5 | Marks:32 | F | F | pass |
+| Test Percentage 10 | Total: 100, Marks:10 | 10% | 10% | pass |
+| Test Percentage 100 | Total: 100, Marks:100 | 100% | 100% | pass |
+| Test Percentage 20 | Total: 100, Marks:20 | 20% | 20% | pass |
+| Test Percentage 30 | Total: 100, Marks:30 | 30% | 30% | pass |
+| Test Percentage 40 | Total: 100, Marks:40 | 40% | 40% | pass |
+| Test Percentage 50 | Total: 100, Marks:50 | 50% | 50% | pass |
+| Test Percentage 60 | Total: 100, Marks:60 | 60% | 60% | pass |
+| Test Percentage 70 | Total: 100, Marks:70 | 70% | 70% | pass |
+| Test Percentage 80 | Total: 100, Marks:80 | 80% | 80% | pass |
+| Test Percentage 90 | Total: 100, Marks:90 | 90% | 90% | pass |
+
+
+#### Invalid Data Test
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid Name | name = "james345" | Error Message | "Only Alphabetical Characters are Allowed." | pass |
+| 02 | Invalid Mark | marks = "24ksd" | Error Message | "Please enter a valid number." | pass |
+| 03 | Mark Out Of Range | marks = 101 | Error Message | "The field Marks must be between 0 and 100." | pass |
+| 04 | Blank Name | name = "" | Error Message | "Name is Required." | pass |
+| 04 | Blank Mark | marks = "" | Error Message | "Marks is Required." | pass |
+
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
