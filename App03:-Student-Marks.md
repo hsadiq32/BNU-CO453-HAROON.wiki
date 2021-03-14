@@ -20,12 +20,17 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-*to be inserted by the student*
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/UML%20Activity%20Diagram.PNG" width="65%">
+
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/UML%20Class%20Diagram.PNG" width="65%">
+
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/webApp.png" width="100%">
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/consoleApp.png" width="60%">
+
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
