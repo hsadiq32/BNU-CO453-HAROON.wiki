@@ -29,7 +29,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Example Screen Shots (36 Marks)
 
 <img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/webApp.png" width="100%">
-<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/consoleApp.png" width="60%">
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/consoleApp.png" width="80%">
 
 ### Results of Unit Testing (44 Marks)
 #### Unit Test
