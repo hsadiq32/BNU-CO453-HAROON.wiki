@@ -34,7 +34,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing (44 Marks)
 #### Unit Test
 
-<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/Unit%20Testing.png" width="60%">
+<img src="https://github.com/hsadiq32/BNU-CO453-HAROON/blob/master/Images/App03/Unit%20Testing.png" width="40%">
 
 #### Valid Data Test
 | Test Type | Input Data | Expected Result | Actual Result | Comment |
