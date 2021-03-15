@@ -98,8 +98,9 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1.	An improvement to this system is to add user logins with different permissions, to allow students to view their data and teachers to view, add, modify and delete data.
+2.	Adding an email service to email students their results would be a great way for the user to receive their data.
+3.	Adding an option to convert other forms of media into student data would be a great improvement. For example, reading an excel table with all details needed and then adding all of the data in bulk into the student marks system.
+4.	A limitation of the current system is not being able to change the test paper’s total marks to be used for other tests as it is set at out of 100 right now.
+5.	An extension would be to allow to categories Students into classes and different test papers to increase the usability of the system.
